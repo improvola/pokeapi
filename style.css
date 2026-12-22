@@ -411,3 +411,42 @@ main {
     display: block;
     margin: 10px auto;
 }
+
+/* CONTENEDOR SUPERIOR */
+.container.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    margin: 0 auto;
+}
+
+/* BOTONES */
+.nav-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-buttons .button-57 {
+    width: 125px;
+    min-height: 38px;
+    padding: 5px 10px;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* BUSCADOR */
+.container.header form {
+    width: min(400px, 90vw);
+    margin: 0;
+}
+
+.container.header input {
+    width: 100%;
+    height: 48px;
+    box-sizing: border-box;
+}
