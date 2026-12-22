@@ -24,10 +24,8 @@ const searchPokemon = event => {
 }
 
 const renderPokemonData = data => {
-    const sprite =  data.sprites.front_default;
-    const { stats, types } = data;
-
-    pokemonContainer.textContent = cardPokemon(pokemon);
+    pokemonContainer.innerHTML = '';
+    cardPokemon(data);
 }
 
 
