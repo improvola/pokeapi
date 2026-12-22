@@ -450,3 +450,15 @@ main {
     height: 48px;
     box-sizing: border-box;
 }
+
+.pokebola-principal {
+    display: flex;
+    justify-content: center;
+    margin: 15px auto 25px;
+}
+
+.pokebola-principal img {
+    width: 110px;
+    height: auto;
+    image-rendering: pixelated;
+}
