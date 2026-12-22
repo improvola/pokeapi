@@ -402,3 +402,12 @@ main {
 .poke{
   display: list-item;    
 }
+
+/* LOGO PRINCIPAL */
+#header__home {
+    width: 280px;
+    max-width: 80vw !important;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
