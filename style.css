@@ -368,6 +368,37 @@ input[type=text]:focus {
  margin-left: 90px;
 }
 
+/* NUEVA DISTRIBUCIÓN DE LA POKEDEX */
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pokebola-principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 35px;
+}
+
+.pokebola-principal img {
+    width: 180px;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.lista {
+    width: 95%;
+    min-height: auto;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
 .poke{
   display: list-item;    
 }
