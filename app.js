@@ -30,21 +30,31 @@ const renderPokemonData = data => {
     pokemonContainer.textContent = cardPokemon(pokemon);
 }
 
-//FETCH
-function fetchPokemon(id){
-    fetch(`https://pokeapi.co/api/v2/pokemon/${id}/`)
-    .then(res => res.json())
-    .then(data => {
-        cardPokemon(data);
-    })
+
+// FETCH DE UN POKEMON
+function fetchPokemon(id) {
+    return fetch(`https://pokeapi.co/api/v2/pokemon/${id}/`)
+        .then(res => res.json());
 }
 
-//INCREMENTADOR
-function fetchPokemons(number) {
-    for (let i = 1; i <= number; i++){
-        fetchPokemon(i);
+// INCREMENTADOR
+async function fetchPokemons(number) {
+
+    const solicitudes = [];
+
+    for (let i = 1; i <= number; i++) {
+        solicitudes.push(fetchPokemon(i));
     }
+
+    const pokemons = await Promise.all(solicitudes);
+
+    pokemons.sort((a, b) => a.id - b.id);
+
+    pokemons.forEach(pokemon => {
+        cardPokemon(pokemon);
+    });
 }
+
 
 //CARDS
 function cardPokemon(pokemon){
