@@ -462,3 +462,38 @@ main {
     height: auto;
     image-rendering: pixelated;
 }
+
+
+/* AJUSTE FINAL DEL ENCABEZADO BLANCO */
+
+#main-header {
+    height: 85px !important;
+    min-height: 85px !important;
+    max-height: 85px;
+    padding: 5px 15px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-header img {
+    width: 40px;
+    max-width: 40px !important;
+    height: auto;
+}
+
+#main-header h1 {
+    font-size: 20px;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* EVITAR ESPACIOS EXTRA DEL BODY */
+body {
+    margin: 0;
+}
+
